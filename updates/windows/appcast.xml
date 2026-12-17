@@ -5,13 +5,13 @@
     <description>Most recent FuseX releases for Windows</description>
     <language>en</language>
     <item>
-      <title>Version 1.10.1-fusex-0.3</title>
-      <sparkle:version>1.10.1-fusex-0.3</sparkle:version>
-      <pubDate>Mon, 16 Nov 2026 00:33:54 +0000</pubDate>
-      <enclosure url="https://github.com/speccytools/fusex/releases/download/1.10.1-fusex-0.3/fusex-1.10.1-fusex-0.3-windows-x64-setup.exe"
+      <title>Version 1.10.2-fusex-0.1</title>
+      <sparkle:version>1.10.2-fusex-0.1</sparkle:version>
+      <pubDate>Thu, 17 Dec 2026 23:28:43 +0000</pubDate>
+      <enclosure url="https://github.com/speccytools/fusex/releases/download/1.10.2-fusex-0.1/fusex-1.10.2-fusex-0.1-windows-x64-setup.exe"
                  sparkle:os="windows-x64"
                  sparkle:installerArguments="/S"
-                 length="10865195"
+                 length="11043035"
                  type="application/octet-stream" />
     </item>
   </channel>
